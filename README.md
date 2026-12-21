@@ -42,19 +42,19 @@ Cloudflare の DNS を使う場合、最初は「プロキシ」をオフ（灰�
 
 ### 4. GitHub 側で独自ドメインを登録
 1. アカウントの Settings → Pages → 「Add a domain」でドメインを**検証**（TXT レコードを追加）。乗っ取り防止のため必ず行う。
-2. リポジトリの Settings → Pages → Custom domain にドメイン（例: `example.com`）を入力 → 保存すると `CNAME` ファイルがリポジトリに作られる。
+2. リポジトリの Settings → Pages → Custom domain にドメイン（例: `miiillmillmill.com`）を入力 → 保存すると `CNAME` ファイルがリポジトリに作られる。
 3. DNS が反映されたら（数分〜24 時間）「Enforce HTTPS」にチェック。
-4. `https://example.com/app-ads.txt` がブラウザで表示されることを確認。
+4. `https://miiillmillmill.com/app-ads.txt` がブラウザで表示されることを確認。
 
 ### 5. 連絡先メールを用意（任意だが推奨）
-- Cloudflare Email Routing（無料）などで `support@example.com` → 普段の Gmail に転送。
+- Cloudflare Email Routing（無料）などで `support@miiillmillmill.com` → 普段の Gmail に転送。
 - Play Console の「デベロッパーの連絡先メール」とポリシー内の「お問い合わせ」をこのアドレスに揃える（現在は GitHub Issues へのリンク）。
 
 ### 6. Google Play Console / AdMob に登録
-1. **両アプリ**のストアの設定 → ストアの連絡先情報 → **ウェブサイト** に `https://example.com` を登録（app-ads.txt はこのドメインのルートから読まれる。ドメインは両アプリで同じにする）。
+1. **両アプリ**のストアの設定 → ストアの連絡先情報 → **ウェブサイト** に `https://miiillmillmill.com` を登録（app-ads.txt はこのドメインのルートから読まれる。ドメインは両アプリで同じにする）。
 2. アプリのコンテンツ → プライバシー ポリシー に各アプリの URL を登録:
-   - `https://example.com/timeline-replay/privacy.html`
-   - `https://example.com/airline-manager/privacy.html`
+   - `https://miiillmillmill.com/timeline-replay/privacy.html`
+   - `https://miiillmillmill.com/airline-manager/privacy.html`
 3. AdMob 管理画面 → アプリ → app-ads.txt で各アプリの状態を確認。クロールに 24 時間〜数日かかる。「承認済み」になれば完了。
 
 ### 7. 旧サイトの扱い
