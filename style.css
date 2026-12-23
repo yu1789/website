@@ -94,6 +94,8 @@ footer p { margin: 0 0 4px; }
   color: var(--text); text-decoration: none;
 }
 .profile-links > li > a:hover { color: var(--primary); border-color: var(--primary); }
+.profile-links .service { display: inline-flex; align-items: center; gap: 12px; }
+.profile-links .icon { flex: none; width: 20px; height: 20px; fill: currentColor; }
 .profile-links .id { color: var(--muted); }
 
 .flight-stats {
