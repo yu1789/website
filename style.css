@@ -63,3 +63,16 @@ ul { padding-left: 1.3em; }
 
 footer { border-top: 1px solid var(--border); padding: 20px 0 32px; font-size: 14px; color: var(--muted); }
 footer p { margin: 0 0 4px; }
+
+.profile { max-width: 520px; margin: 0 auto; padding: clamp(48px, 14vh, 128px) 18px 48px; }
+.profile .avatar { display: block; border-radius: 50%; object-fit: cover; margin-bottom: 20px; }
+.profile h2 { margin: 48px 0 0; }
+.profile h2 + .profile-links { margin-top: 12px; }
+.profile-links { list-style: none; margin: 32px 0 0; padding: 0; border-top: 1px solid var(--border); }
+.profile-links a {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px;
+  padding: 14px 0; border-bottom: 1px solid var(--border);
+  color: var(--text); text-decoration: none;
+}
+.profile-links a:hover { color: var(--primary); border-color: var(--primary); }
+.profile-links .id { color: var(--muted); }

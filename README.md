@@ -1,15 +1,16 @@
-# yu1789 Apps（プライバシーポリシー・app-ads.txt 用サイト）
+# miiillmillmill.com（プロフィール・アプリのプライバシーポリシー・app-ads.txt）
 
 ビルド不要の静的サイトです。フォルダごと公開すれば動きます。
 
 | URL（公開後） | ファイル |
 |---|---|
-| `/` | `index.html`（アプリ一覧） |
+| `/` | `index.html`（プロフィール。アプリの情報は載せない） |
+| `/apps/` | `apps/index.html`（アプリ一覧） |
 | `/app-ads.txt` | `app-ads.txt`（両アプリ共通。AdMob のパブリッシャー ID が同じため 1 行で足りる） |
 | `/timeline-replay/privacy.html`（日本語）・`privacy-en.html` | Timeline Replay のポリシー |
 | `/airline-manager/privacy.html`（日本語）・`privacy-en.html`・`privacy-zh.html` | エアライン経営のポリシー |
 
-アプリを追加するときは、`<アプリ名>/privacy.html` を作り、`index.html` にカードを 1 つ足します。
+アプリを追加するときは、`<アプリ名>/privacy.html` を作り、`apps/index.html` にカードを 1 つ足します。
 別の広告ネットワークを追加したら、その指示に従って `app-ads.txt` に行を追加します。
 
 ローカル確認: `python -m http.server 8000` → http://localhost:8000/
