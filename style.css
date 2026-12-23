@@ -142,3 +142,52 @@ footer p { margin: 0 0 4px; }
   .notes a { display: block; }
   .notes .thumb { display: block; margin-bottom: 8px; }
 }
+
+/* やっているゲーム */
+.home [hidden] { display: none; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; }
+.gear {
+  width: 36px; height: 36px; padding: 8px; border: 0; border-radius: 10px;
+  background: none; color: var(--muted); cursor: pointer;
+}
+.gear:hover { background: var(--border); color: var(--text); }
+.gear svg { display: block; width: 20px; height: 20px; }
+.tools, .actions { display: flex; gap: 8px; }
+.btn {
+  padding: 7px 14px; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface); color: var(--text); font: inherit; font-size: 14px; cursor: pointer;
+}
+.btn:hover { border-color: var(--primary); }
+.btn:disabled { opacity: .6; cursor: progress; }
+.btn.primary { border-color: var(--primary); background: var(--primary); color: var(--surface); }
+.btn.danger { margin-right: auto; color: var(--danger); }
+.games { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+.games:empty { display: none; }
+.game {
+  display: block; width: 100%; height: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--surface); color: var(--text); font: inherit; text-align: left; text-decoration: none; overflow-wrap: anywhere;
+}
+a.game:hover, button.game:hover { border-color: var(--primary); }
+button.game { cursor: pointer; }
+.game > span { display: block; }
+.game-name { font-weight: 700; line-height: 1.5; }
+.game-platform { font-size: 12px; color: var(--muted); }
+.game-comment { margin-top: 4px; font-size: 14px; line-height: 1.6; white-space: pre-line; }
+
+.home { --danger: #b3261e; }
+@media (prefers-color-scheme: dark) { .home { --danger: #ff9c94; } }
+.home dialog {
+  width: min(440px, calc(100vw - 24px)); padding: 24px; border: 1px solid var(--border); border-radius: 16px;
+  background: var(--surface); color: var(--text);
+}
+.home dialog::backdrop { background: rgb(0 0 0 / .5); }
+.home dialog h2 { margin: 0 0 12px; }
+.home dialog label { display: block; margin-bottom: 12px; font-size: 14px; }
+.home dialog label > :is(input:not([type="checkbox"]), textarea) {
+  display: block; width: 100%; margin-top: 4px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--bg); color: var(--text); font: inherit; font-size: 16px; resize: vertical;
+}
+.home dialog .check { display: flex; align-items: center; gap: 8px; }
+.form-error { color: var(--danger); font-size: 14px; }
+.form-error:empty { display: none; }
+.actions { justify-content: flex-end; }
