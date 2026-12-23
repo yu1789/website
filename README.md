@@ -11,6 +11,7 @@
 | `/airline-manager/privacy.html`（日本語）・`privacy-en.html`・`privacy-zh.html` | エアライン経営のポリシー |
 
 アプリを追加するときは、`<アプリ名>/privacy.html` を作り、`apps/index.html` にカードを 1 つ足します。
+トップページの「旅行記」は、毎週月曜の早朝に GitHub Actions（`.github/workflows/update-notes.yml`）が note の記事一覧から自動で書き換えます。すぐ反映したいときは Actions の画面から手動で実行します。
 別の広告ネットワークを追加したら、その指示に従って `app-ads.txt` に行を追加します。
 
 ローカル確認: `python -m http.server 8000` → http://localhost:8000/
