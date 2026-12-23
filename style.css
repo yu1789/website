@@ -64,9 +64,28 @@ ul { padding-left: 1.3em; }
 footer { border-top: 1px solid var(--border); padding: 20px 0 32px; font-size: 14px; color: var(--muted); }
 footer p { margin: 0 0 4px; }
 
-.profile { max-width: 520px; margin: 0 auto; padding: clamp(48px, 14vh, 128px) 18px 48px; }
+.profile { max-width: 1440px; margin: 0 auto; padding: clamp(24px, 8vh, 96px) clamp(12px, 4vw, 64px) 48px; }
+.trips { container-type: inline-size; display: grid; gap: clamp(16px, 2vw, 32px); }
+
+/* トップページの背景（旅行の写真）と、文字を載せる半透明のパネル */
+.home { --panel: rgb(255 255 255 / .88); --photo: url("images/dubrovnik-1920.webp"); --photo-pos: 40% 50%; --border: rgb(28 35 44 / .14); --muted: #4c5663; }
+.home::before {
+  content: ""; position: fixed; inset: 0; z-index: -1;
+  background: var(--bg) var(--photo) var(--photo-pos) / cover no-repeat;
+}
+@media (max-width: 700px) { .home { --photo: url("images/dubrovnik-960.webp"); } }
+@media (prefers-color-scheme: dark) {
+  .home { --panel: rgb(17 22 28 / .8); --photo: url("images/aurora-1920.webp"); --photo-pos: 50% 30%; --border: rgb(255 255 255 / .16); --muted: #b3bdc9; }
+}
+@media (prefers-color-scheme: dark) and (max-width: 700px) { .home { --photo: url("images/aurora-960.webp"); } }
+.home .panel {
+  padding: clamp(20px, 2.4vw, 36px); border-radius: 20px; background: var(--panel);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+}
+.home .profile-links li:last-child > a { border-bottom: 0; }
 .profile .avatar { display: block; border-radius: 50%; object-fit: cover; margin-bottom: 20px; }
-.profile h2 { margin: 48px 0 0; }
+.profile h2 { margin: 0; }
+.trips { margin-top: 16px; }
 .profile h2 + .profile-links { margin-top: 12px; }
 .profile-links { list-style: none; margin: 32px 0 0; padding: 0; border-top: 1px solid var(--border); }
 .profile-links > li > a {
@@ -78,8 +97,19 @@ footer p { margin: 0 0 4px; }
 .profile-links .id { color: var(--muted); }
 
 .flight-stats {
-  list-style: none; margin: 0; padding: 16px 0; border-bottom: 1px solid var(--border);
+  list-style: none; margin: 12px 0 0; padding: 0;
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+}
+@container (min-width: 620px) {
+  .flight-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* 広い画面: 左にプロフィール、右に旅の記録 */
+@media (min-width: 860px) {
+  .profile {
+    display: grid; grid-template-columns: minmax(330px, 1fr) minmax(0, 2.2fr);
+    gap: clamp(16px, 2vw, 32px); align-items: start;
+  }
+  .trips { margin-top: 0; }
 }
 .flight-stats[hidden] { display: none; }
 .flight-stats a {
@@ -87,6 +117,8 @@ footer p { margin: 0 0 4px; }
   border: 1px solid var(--border); border-radius: 12px; color: var(--text); text-decoration: none;
 }
 .flight-stats a:hover { border-color: var(--primary); }
+.more { display: inline-block; margin-top: 14px; text-decoration: none; }
+.more:hover { text-decoration: underline; }
 .stat-label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 8px; font-size: 13px; color: var(--muted); }
 .stat-more { color: var(--primary); }
 .stat-value { display: block; font-size: 14px; line-height: 1.5; }

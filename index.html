@@ -11,10 +11,11 @@
 <meta property="og:url" content="https://miiillmillmill.com/">
 <meta property="og:image" content="https://miiillmillmill.com/icon.jpg">
 <link rel="icon" href="icon.jpg">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-<body>
+<body class="home">
 <main class="profile">
+<section class="about panel">
   <img class="avatar" src="icon.jpg" alt="" width="112" height="112">
   <h1>μ</h1>
   <p>旅行好きな大学生です。一人旅の記録を note に書いています。</p>
@@ -25,37 +26,45 @@
     <li><a href="https://x.com/miiillmillmill" rel="me"><span>X</span><span class="id">@miiillmillmill</span></a></li>
     <li><a href="mailto:miiillmillmill@miiillmillmill.com"><span>メール</span><span class="id">miiillmillmill@miiillmillmill.com</span></a></li>
   </ul>
+</section>
 
-  <h2>旅の記録</h2>
+<div class="trips">
+<section class="panel">
+  <h2>Flight Log</h2>
+  <ul class="flight-stats" id="flight-stats">
+    <li><a href="flight-log/#year" data-stat="year">
+      <span class="stat-label">総フライト<span class="stat-more">表を見る ›</span></span>
+      <span class="stat-value"><b>–</b>便</span>
+      <span class="stat-sub">&nbsp;</span>
+    </a></li>
+    <li><a href="flight-log/#airport" data-stat="airport">
+      <span class="stat-label">空港<span class="stat-more">表を見る ›</span></span>
+      <span class="stat-value"><b>–</b>か所</span>
+      <span class="stat-sub">&nbsp;</span>
+    </a></li>
+    <li><a href="flight-log/#route" data-stat="route">
+      <span class="stat-label">路線<span class="stat-more">表を見る ›</span></span>
+      <span class="stat-value"><b>–</b>路線</span>
+      <span class="stat-sub">&nbsp;</span>
+    </a></li>
+    <li><a href="flight-log/#type" data-stat="type">
+      <span class="stat-label">機種<span class="stat-more">表を見る ›</span></span>
+      <span class="stat-value"><b>–</b>種類</span>
+      <span class="stat-sub">&nbsp;</span>
+    </a></li>
+  </ul>
+  <a class="more" href="flight-log/">すべてのフライトを見る ›</a>
+</section>
+
+<section class="panel">
+  <h2>旅行記</h2>
   <ul class="profile-links">
-    <li><a href="flight-log/"><span>Flight Log</span><span class="id">これまでに乗った飛行機</span></a>
-      <ul class="flight-stats" id="flight-stats">
-        <li><a href="flight-log/#year" data-stat="year">
-          <span class="stat-label">総フライト<span class="stat-more">表を見る ›</span></span>
-          <span class="stat-value"><b>–</b>便</span>
-          <span class="stat-sub">&nbsp;</span>
-        </a></li>
-        <li><a href="flight-log/#airport" data-stat="airport">
-          <span class="stat-label">空港<span class="stat-more">表を見る ›</span></span>
-          <span class="stat-value"><b>–</b>か所</span>
-          <span class="stat-sub">&nbsp;</span>
-        </a></li>
-        <li><a href="flight-log/#route" data-stat="route">
-          <span class="stat-label">路線<span class="stat-more">表を見る ›</span></span>
-          <span class="stat-value"><b>–</b>路線</span>
-          <span class="stat-sub">&nbsp;</span>
-        </a></li>
-        <li><a href="flight-log/#type" data-stat="type">
-          <span class="stat-label">機種<span class="stat-more">表を見る ›</span></span>
-          <span class="stat-value"><b>–</b>種類</span>
-          <span class="stat-sub">&nbsp;</span>
-        </a></li>
-      </ul>
-    </li>
     <li><a href="https://note.com/miiillmillmill/n/nb0885e99a940">【天草】天草エアラインのサンタコス割で行く</a></li>
     <li><a href="https://note.com/miiillmillmill/n/n29893a946a86">【フィンランド】オーロラを見るためにレンタカーに乗る</a></li>
     <li><a href="https://note.com/miiillmillmill/n/na2803ee2c402">Windowsのロック画面、実際に行ってみる【ドブロブニク・クロアチア】</a></li>
   </ul>
+</section>
+</div>
 </main>
 <script src="flight-stats.js?v=1"></script>
 </body>
